@@ -4,7 +4,26 @@
 
 
 # 💻 Tech Stack:
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white)
+
+## 🌐 Network Engineering & Security
+
+![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
+![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-176B87?style=for-the-badge)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-334155?style=for-the-badge)
+![VLAN](https://img.shields.io/badge/VLAN-0078D4?style=for-the-badge)
+![ACL](https://img.shields.io/badge/Access_Control_Lists-166534?style=for-the-badge)
+![Network Segmentation](https://img.shields.io/badge/Network_Segmentation-075985?style=for-the-badge)
+![Routing and Switching](https://img.shields.io/badge/Routing_%26_Switching-475569?style=for-the-badge)
+
+## 🛡️ Cybersecurity Research & Frameworks
+
+![NIST](https://img.shields.io/badge/NIST_CSF_2.0-174C85?style=for-the-badge)
+![OT Security](https://img.shields.io/badge/OT_Security-9A3412?style=for-the-badge)
+![Cyber Resilience](https://img.shields.io/badge/Cyber_Resilience-166534?style=for-the-badge)
+![Zenodo](https://img.shields.io/badge/Zenodo-1682D4?style=for-the-badge&logo=zenodo&logoColor=white)
+![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=farheenrf&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=farheenrf&theme=dark&hide_border=false)<br/>
