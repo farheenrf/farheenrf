@@ -3,6 +3,18 @@
 💻 IT professional with interests in computer networking, cybersecurity, cloud technologies, and technical project management.<br><br>🔐 **Current Research:** Developing and validating a cost-effective network segmentation and cyber resilience framework for small U.S. manufacturing businesses.<br><br>🧪 **Hands-on Labs:** Building and documenting network configurations, connectivity testing, VLAN segmentation, and security concepts using Cisco Packet Tracer.<br><br>📚 **Currently Exploring:** Network security, cloud infrastructure, IT automation, and cybersecurity best practices.<br><br>🎥 **Educational Content:** Creating practical IT and cybersecurity tutorials to help beginners understand technical concepts.<br><br>🔗 **Featured Research Project:** [Small Manufacturing Network Resilience](https://github.com/farheenrf/small-manufacturing-network-resilience)
 
 
+## 📄 Featured Research Publication
+
+**A Low-Cost Network Security Framework for Small U.S. Manufacturing Businesses: A Simulation-Based Approach**
+
+December 2026 | Open-access preprint | Version 1.1
+
+Simulation-based research exploring network segmentation, access control policies and cyber resilience for small manufacturing businesses.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25206068.svg)](https://doi.org/10.5281/zenodo.25206068)
+
+[Read Research Paper](https://doi.org/10.5281/zenodo.25206068) | [ORCID Profile](https://orcid.org/0009-0000-6063-402X)
+
 # 💻 Tech Stack:
 
 ## 🌐 Network Engineering & Security
