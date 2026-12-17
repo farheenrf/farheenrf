@@ -36,6 +36,17 @@ Simulation-based research exploring network segmentation, access control policie
 ![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
+
+## 🔬 Research & Professional Resources
+
+- 📄 [Published Research Preprint](https://doi.org/10.5281/zenodo.25206068)
+- 🛡️ [Manufacturing Cyber Resilience Toolkit](https://farheenrf.github.io/manufacturing-cyber-resilience-website/)
+- 🧪 [Network Security Technical Labs](https://github.com/farheenrf/small-manufacturing-network-resilience)
+- 📊 [Research & Evidence Dashboard](https://farheenrf.github.io/manufacturing-cyber-resilience-website/research.html)
+- 🎥 [TechTalk Labs – YouTube](https://www.youtube.com/@techtalklabsit)
+- 🎓 [ORCID Researcher Profile](https://orcid.org/0009-0000-6063-402X)
+- 💼 [LinkedIn](https://www.linkedin.com/in/farheenrf/)
+
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=farheenrf&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=farheenrf&theme=dark&hide_border=false)<br/>
