@@ -47,12 +47,10 @@ Simulation-based research exploring network segmentation, access control policie
 - 🎓 [ORCID Researcher Profile](https://orcid.org/0009-0000-6063-402X)
 - 💼 [LinkedIn](https://www.linkedin.com/in/farheenrf/)
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=farheenrf&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=farheenrf&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=farheenrf&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+# 📊 Research & Technical Statistics
+
+![Research and Technical Statistics](./research-stats.svg)
 
 ---
-[![](https://komarev.com/ghpvc/?username=farheenrf&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![Profile Views](https://komarev.com/ghpvc/?username=farheenrf&color=blue&style=flat)
